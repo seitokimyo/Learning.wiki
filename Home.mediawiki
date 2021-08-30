@@ -1,3 +1,7 @@
+Questa è la versione italiana del wiki di Seito Kimyo.
+Si tratta di un wiki che definirei metaprogettuale e che viene costruito attorno a diverse fonti.
+ 
+
 This project is inspired by many differents source. From github I found inspiration by https://github.com/cmonty/reading-list (@corymonty)
 In particular by this sentence: _"The existence of this project came from two patterns introduced by Dave Hoover: Reading List and Record What You Learn. A book, in this instance, is anything through which I'm gaining knowledge (be it a podcast, book, blog, or screencast)."_
 
