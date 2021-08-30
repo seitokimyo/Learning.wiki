@@ -1,5 +1,5 @@
 Questa è la versione italiana del wiki di Seito Kimyo.
-Si tratta di un wiki che definirei metaprogettuale e che viene costruito attorno a diverse fonti.
+Si tratta di un wiki metaprogettuale e che viene costruito attorno a diverse fonti.
  
 
 This project is inspired by many differents source. From github I found inspiration by https://github.com/cmonty/reading-list (@corymonty)
