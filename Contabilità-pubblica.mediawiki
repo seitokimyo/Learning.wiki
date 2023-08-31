@@ -17,6 +17,8 @@ A partire dalle regole macro di formazione e coordinamento del bilancio<ref>Test
 =Sitografia=
 [https://www.rgs.mef.gov.it/VERSIONE-I/pubblicazioni/index.html Pubblicazioni della Ragioneria Generale dello Stato]
 <br>[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/principi_contabili/ Principi contabili]
+<br>[https://www.camera.it/temiap/documentazione/temi/pdf/1105358.pdf?_1572302782415 legge 163 2016]
+==Formazione==
 <br>[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/index.html Arconet]
 <br>[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/formazione_istituzionale/ Formazione Arconet]
 <br>[https://learninglab.sna.gov.it/moodle/local/staticpage/view.php?page=opensna Formazione SNA]
