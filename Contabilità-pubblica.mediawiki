@@ -15,6 +15,6 @@ Questa sezione sarà dunque dedicata all'analisi di questi aspetti.
 A partire dalle regole macro di formazione e coordinamento del bilancio, questa seconda sezione è invece dedicata più specificatamente alla contabilità pubblica: si affronterà l'armonizzazione contabile ed i relativi principi di contabilità finanziaria.
 
 =Sitografia=
-==Bilancio==
 [https://www.rgs.mef.gov.it/VERSIONE-I/pubblicazioni/index.html Pubblicazioni della Ragioneria Generale dello Stato]
+[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/principi_contabili/ Principi contabili]
 
