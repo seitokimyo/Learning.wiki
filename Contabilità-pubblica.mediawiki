@@ -18,3 +18,6 @@ A partire dalle regole macro di formazione e coordinamento del bilancio, questa 
 [https://www.rgs.mef.gov.it/VERSIONE-I/pubblicazioni/index.html Pubblicazioni della Ragioneria Generale dello Stato]
 <br>[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/principi_contabili/ Principi contabili]
 
+=Note=
+<references />
+
