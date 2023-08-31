@@ -16,5 +16,5 @@ A partire dalle regole macro di formazione e coordinamento del bilancio, questa 
 
 =Sitografia=
 [https://www.rgs.mef.gov.it/VERSIONE-I/pubblicazioni/index.html Pubblicazioni della Ragioneria Generale dello Stato]
-[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/principi_contabili/ Principi contabili]
+<br>[https://www.rgs.mef.gov.it/VERSIONE-I/e_government/amministrazioni_pubbliche/arconet/principi_contabili/ Principi contabili]
 
