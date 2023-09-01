@@ -1,3 +1,7 @@
 Pagina di accesso alle risorse relative al diritto amministrativo.
 <br>Ad ogni argomento sarà dedicata un'apposita sezione, via via potranno essere aperte nuove pagine che faranno riferimento a questa come indice.
 
+=Il diritto della Pubblica amministrazione=
+==Cosa si intende per Pubblica amministrazione==
+I criteri per distinguere una PA rispetto ad un soggetto privato non sono univoci.
+
