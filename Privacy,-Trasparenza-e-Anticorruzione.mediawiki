@@ -13,7 +13,7 @@ Per chiarezza espositiva la pagina sarà suddivisa in sottosezioni dedicate ad o
 
 =PIAO=
 [https://www.forumpa.it/riforma-pa/piao-cose-il-piano-integrato-di-attivita-e-organizzazione-e-cosa-cambia-per-le-pubbliche-amministrazioni/ Scheda su PIAO (ForumPA)]
-<ref>https://elearning.fondazioneifel.it/mod/lesson/view.php?id=1534 Formazione online sul PIAO (IFEL)</ref>
+[https://elearning.fondazioneifel.it/mod/lesson/view.php?id=1534 Formazione online sul PIAO (IFEL)]
 
 =Regione Sardegna=
 [https://delibere.regione.sardegna.it/it/visualizza_delibera.page?contentId=DBR57377 Codice di comportamento del personale del sistema Sardegna]
