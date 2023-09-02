@@ -6,6 +6,6 @@ Pagina di accesso alle risorse relative al diritto amministrativo.
 <br>Questa prima parte definisce quali sono 
 
 =Norme=
-[https://www.bosettiegatti.eu/info/norme/statali/1990_0241.htm Legge 241/1990]
-[https://www.bosettiegatti.eu/info/norme/statali/costituzione.htm Costituzione]
+[https://www.bosettiegatti.eu/info/norme/statali/costituzione.htm Costituzione]<br>[https://www.bosettiegatti.eu/info/norme/statali/1990_0241.htm Legge 241/1990]
+
 
