@@ -4,7 +4,7 @@
 <br>[[Diritto costituzionale]]
 <br>[[Diritto del lavoro]]
 <br>[[Contabilità pubblica]] (beta)
-<br>[[Contratti pubblici]]
+<br>[[Contratti pubblici]] (beta)
 <br>[[Privacy, Trasparenza e Anticorruzione]] (superbeta)
 <br>[[Organizzazione e ordinamento]] (superbeta)
 <br>[[Mngmnt]]
