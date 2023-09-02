@@ -1,5 +1,11 @@
 Pagina di accesso alle risorse relative al diritto amministrativo.
 <br>Ad ogni argomento sarà dedicata un'apposita sezione, via via potranno essere aperte nuove pagine che faranno riferimento a questa come indice.
 
+=Le sezioni di studio=
 [[Il diritto delle Pubbliche amministrazioni]]
+<br>Questa prima parte definisce quali sono 
+
+=Norme=
+[https://www.bosettiegatti.eu/info/norme/statali/1990_0241.htm Legge 241/1990]
+[https://www.bosettiegatti.eu/info/norme/statali/costituzione.htm Costituzione]
 
