@@ -3,7 +3,7 @@ Pagina di accesso alle risorse relative al diritto amministrativo.
 
 =Le sezioni di studio=
 [[Il diritto delle Pubbliche amministrazioni]]
-<br>Questa prima parte definisce quali sono 
+<br>Questa prima parte definisce l'oggetto di studio del Diritto amministrativo o per meglio dire il diritto delle pubbliche amministrazioni.
 
 =Norme=
 [https://www.bosettiegatti.eu/info/norme/statali/costituzione.htm Costituzione]<br>[https://www.bosettiegatti.eu/info/norme/statali/1990_0241.htm Legge 241/1990]
