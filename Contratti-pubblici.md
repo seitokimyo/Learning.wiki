@@ -1,0 +1,1 @@
+[https://www.bosettiegatti.eu/info/norme/statali/2023_0036.htm Il nuovo codice dei contratti: D.Lgs. 36/2023]
