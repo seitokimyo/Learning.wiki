@@ -16,4 +16,8 @@ L'enunciato dell'art. 97 Cost. relativo al principio di buona amministrazione vi
 Con la legge 240/1991 il rispetto del buon andamento e dei criteri di tempestività assumono un carattere sostanziale e possono essere azionati anche in sede di Giudizio Amministrativo in quanto vera e propria violazione di legge.
 ====Principio di pubblicità e trasparenza====
 Questo principio è volto a '''rendere visibile e controllabile dall'esterno''' l'operato della PA, secondo il canone della c.d. "Casa di vetro", sia ai fini di contrasto alla corruzione ma anche per conseguire una maggiore efficienza e consentire la partecipazione specifica (dei controinteressati) e generale (dei cittadini) all'attività della amministrazione pubblica.
-<br>
+<br>Le declinazioni di questo principio si possono rinvenire in diverse norme dell'agire amministrativo:
+* obbligo di motivazione
+* accesso ai documenti amministrativi
+* obbligo di comunicazione di avvio del procedimento
+* partecipazione del privato al procedimento
