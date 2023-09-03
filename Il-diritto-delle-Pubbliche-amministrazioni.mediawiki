@@ -3,9 +3,11 @@
 La definizione di pubblica amministrazione è importante sotto diversi aspetti in particolare per definire quale norme applicare in materia di autorganizzazione, per l'inquadramento del personale, per la possibilità di agire in autotutela e per individuare la competenza giudisdizionale, essendo per le pubbliche amministrazioni competente il Giudice Amministrativo.
 Nel tempo la definizione di PA è andata evolvendosi in particolare per gli effetti del diritto comunitario. Così dalle definizione più formali, in cui venivano espressamente elencate le PA, come ad esempio nell'art.2 del dlgs 165/2001. Si passava alle definizioni più sostanziali ispirate dal Reg (CE)... ripresa ad esempio dalla legge 192/2011 che nello stabilire a quali soggetti dovesse essere applicata quella specifica norma richiamava i criteri che definiscono PA il soggetto...
 ==L'azione amministrativa==
+
+===Principi costituzionali===
 I principi costituzionali che ispirano l'azione amministrativa possono essere rintracciati chiaramente nella Costituzione (artt. 97, 24, 113 ecc..) e sono ripresi dal primo articolo della legge 241/1990.
-===Principio di legalità===
+====Principio di legalità====
 Oltre ad essere un principio generale dell'ordinamento italiano, il principio di legalità ha per la Pa un'accezione più specifica, in quanto ogni dimensione del potere amministrativo trova fondamento nella legge: così è per l'art. 97 della costituzione: ''"I pubblici uffici sono organizzati secondo disposizioni di legge in modo che siano assicurati il buon andamento e l'imparzialità dell'Amministrazione"'')
-===Principio di buona amministrazione===
+====Principio di buona amministrazione====
 L'enunciato dell'art. 97 Cost. relativo al principio di buona amministrazione viene poi declinato dall'art. 1 della legge 241/90 in economicità ed efficacia, pubblicità, trasparenza. Inoltre un tema sempre più importante è quello della celerità, tempestività del provvedimento amministrativo. 
 Con la legge 240/1991 il rispetto del buon andamento e dei criteri 
