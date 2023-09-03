@@ -50,7 +50,9 @@ di cui si compone il PIAO.
 *[https://www.regione.sardegna.it/regione/amministrazione-trasparente/altri-contenuti/piano-triennale-per-la-prevenzione-della-corruzione-e-per-la-trasparenza Regione Sardegna: il piano Anticorruzione nel PIAO]
 *[https://delibere.regione.sardegna.it/protected/54223/0/def/ref/DBR54224/ Nomina del responsabile della prevenzione della corruzione e della trasparenza dell’Amministrazione regionale. Legge 6 novembre 2012, n. 190, articolo 1, comma 7]
 
-
+=Il codice della trasparenza delle Pubbliche amministrazioni=
+In attuazione della legge anticorruzione, nel 2013 è stato adottato il Codice della trasparenza delle pubbliche amministrazioni, che ha riordinato le disposizioni in materia di obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni. Successivamente, nell'ambito della riforma della p.a., il Codice è stato modificato ed integrato al fine di ampliare gli ambiti di trasparenza della p.a. e di risolvere alcune criticità emerse nella prima fase di applicazione. In tale quadro, sono state introdotte alcune novità per l'ordinamento, come il diritto di accesso civico libero, alla stregua del Freedom of Information Act.
+*[https://temi.camera.it/leg17/temi/trasparenza_pa#:~:text=Lgs.,190%2F2012). Sintesi del codice della trasparenza] (Camera dei deputati) 
 
 =Note=
 <references />
