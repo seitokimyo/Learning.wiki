@@ -12,12 +12,13 @@ Per chiarezza espositiva la pagina sarà suddivisa in sottosezioni dedicate ad o
 * [https://leg16.camera.it/561?appro=728&Legge+190%2F2012+-+Misure+anticorruzione+nella+p.a. Scheda della Camera sulla Legge 190 2012]
 
 
-=PIAO: SOTTOSEZIONE ANTICORRUZIONE=
-Secondo le indicazioni dell'ANAC contenute nel PNA 2022, l’intento del legislatore è quello di evitare un’impostazione del PIAO quale mera giustapposizione di Piani assorbiti dal nuovo strumento e di arrivare ad una '''reingegnerizzazione dei processi delle attività delle PP.AA.''', in cui gli stessi siano costantemente valutati sotto i diversi profili della performance e dell’anticorruzione, assistiti da adeguate risorse sia
+=PIAO: la sottosezione Rischi corruttivi e trasparenza=
+La sottosezione dedicata all'anticorruzione, che rimpiazza il precedente Piano per la prevenzione della corruzione, è compreso nella sezione Valore pubblico, performance e Anticorruzione.
+<br>Secondo le indicazioni dell'ANAC contenute nel PNA 2022, l’intento del legislatore è quello di evitare un’impostazione del PIAO quale mera giustapposizione di Piani assorbiti dal nuovo strumento e di arrivare ad una '''reingegnerizzazione dei processi delle attività delle PP.AA.''', in cui gli stessi siano costantemente valutati sotto i diversi profili della performance e dell’anticorruzione, assistiti da adeguate risorse sia
 finanziarie che umane. Ciò ha riflessi anche sul modo di lavorare dei vari soggetti che contribuiscono alla predisposizione
 del PIAO, necessariamente improntato ad una maggiore collaborazione
 
-==Struttura del PIAO==
+==Struttura della sottosezione anticorruzione==
 Gli elementi strutturali della sezione anticorruzione del Piao vengono così individuati:
 ===Obiettivi strategici===
 Il primo obiettivo che va posto è quello del valore pubblico secondo le indicazioni che sono contenute nel D.M. n.
