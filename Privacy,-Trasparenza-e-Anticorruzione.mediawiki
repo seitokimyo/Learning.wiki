@@ -16,27 +16,29 @@ Per chiarezza espositiva la pagina sarà suddivisa in sottosezioni dedicate ad o
 Secondo le indicazioni dell'ANAC contenute nel PNA 2022, l’intento del legislatore è quello di evitare un’impostazione del PIAO quale mera giustapposizione di Piani assorbiti dal nuovo strumento e di arrivare ad una '''reingegnerizzazione dei processi delle attività delle PP.AA.''', in cui gli stessi siano costantemente valutati sotto i diversi profili della performance e dell’anticorruzione, assistiti da adeguate risorse sia
 finanziarie che umane. Ciò ha riflessi anche sul modo di lavorare dei vari soggetti che contribuiscono alla predisposizione
 del PIAO, necessariamente improntato ad una maggiore collaborazione
-<br>Gli elementi strutturali della sezione anticorruzione del Piao vengono così individuati:
-==Obiettivi strategici==
+
+==Struttura del PIAO==
+Gli elementi strutturali della sezione anticorruzione del Piao vengono così individuati:
+===Obiettivi strategici===
 Il primo obiettivo che va posto è quello del valore pubblico secondo le indicazioni che sono contenute nel D.M. n.
 132/2022.
 L’obiettivo della creazione di valore pubblico può essere raggiunto avendo chiaro che la prevenzione della corruzione e
 la trasparenza sono dimensioni del e per la creazione del valore pubblico, di natura trasversale per la realizzazione
 della missione istituzionale di ogni amministrazione o ente.
-==Analisi del contesto esterno ed interno. Mappatura dei processi==
+===Analisi del contesto esterno ed interno. Mappatura dei processi===
 L'analisi del contesto esterno ed interno
 diventa presupposto dell’intero processo di pianificazione per guidare sia nella scelta delle strategie capaci di produrre
 valore pubblico sia nella predisposizione delle diverse sottosezioni del PIAO
 Ne risulta, in questo modo, rafforzata anche la '''logica di integrazione tra performance e prevenzione della corruzione'''
 che l’Autorità nel PNA ha da tempo sostenuto.
 L’illustrazione delle principali dinamiche che caratterizzano il contesto esterno ed interno di una amministrazione è,
-infatti, elemento essenziale del Piano della performance16, così come costituisce la prima fase del processo di gestione
+infatti, elemento essenziale del Piano della performance, così come costituisce la prima fase del processo di gestione
 del rischio corruttivo. A ciò si aggiunga che la struttura organizzativa, elemento essenziale del contesto interno, deve
 essere esaminata anche con riferimento alla sezione “Organizzazione e capitale umano” del PIAO.
 È quindi importante che le amministrazioni svolgano una sola volta tali attività di analisi funzionali per le diverse sezioni
 di cui si compone il PIAO.
 
-
+==Risorse esterne==
 *[https://piao.dfp.gov.it/ Portale PIAO]
 *[https://www.forumpa.it/riforma-pa/piao-cose-il-piano-integrato-di-attivita-e-organizzazione-e-cosa-cambia-per-le-pubbliche-amministrazioni/ Scheda su PIAO (ForumPA)]
 *[https://elearning.fondazioneifel.it/mod/lesson/view.php?id=1534 Formazione online sul PIAO (IFEL)]
