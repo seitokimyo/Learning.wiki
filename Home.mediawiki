@@ -1,13 +1,13 @@
 =Materie=
 [[Diritto dell'Unione europea]]
-<br>[[Diritto amministrativo]] (superbeta)
+<br>[[Diritto amministrativo]] (beta)
 <br>[[Diritto costituzionale]]
 <br>[[Diritto del lavoro]]
 <br>[[Contabilità pubblica]] (beta)
 <br>[[Contratti pubblici]] (beta)
-<br>[[Privacy, Trasparenza e Anticorruzione]] (superbeta)
+<br>[[Privacy, Trasparenza e Anticorruzione]] (beta)
 <br>[[Organizzazione e ordinamento]] (superbeta)
-<br>[[Management]]
+<br>[[Management]] (solo appunti)
 <br>[[Cdc]]
 
 =Riferimenti=
