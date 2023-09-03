@@ -2,8 +2,19 @@ Pagina di accesso alle risorse relative al diritto amministrativo.
 <br>Ad ogni argomento sarà dedicata un'apposita sezione, via via potranno essere aperte nuove pagine che faranno riferimento a questa come indice.
 
 =Le sezioni di studio=
-[[Il diritto delle Pubbliche amministrazioni]]
+==[[Il diritto delle Pubbliche amministrazioni]]==
 <br>Questa prima parte definisce l'oggetto di studio del Diritto amministrativo o per meglio dire il diritto delle pubbliche amministrazioni.
+*Profilo soggettivo
+*Profilo oggettivo: l'azione amministrativa
+*[[Le fonti]]
+*il profilo processuale
+==[[La relazione tra la PA ed i privati]]
+*Il potere amministrativo
+*L'interesse legittimo
+==[[L'organizzazione]]==
+
+[[Il procedimento amministrativo]]
+[[Il 
 
 =Norme=
 [https://www.bosettiegatti.eu/info/norme/statali/costituzione.htm Costituzione]<br>[https://www.bosettiegatti.eu/info/norme/statali/1990_0241.htm Legge 241/1990]
