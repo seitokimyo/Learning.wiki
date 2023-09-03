@@ -26,7 +26,8 @@ Pagina di accesso alle risorse relative al diritto amministrativo.
 *[[Gli accordi pubblici]]
 *[[I contratti della PA]]
 ==[[Responsabilità]]==
-
+*[[Responsabilità civile]]
+*[[Responsabilità nei confronti della PA]]
 =Norme=
 [https://www.bosettiegatti.eu/info/norme/statali/costituzione.htm Costituzione]<br>[https://www.bosettiegatti.eu/info/norme/statali/1990_0241.htm Legge 241/1990]
 
