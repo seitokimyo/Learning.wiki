@@ -2,7 +2,10 @@ La pagina è dedicata ai tre argomenti della Privacy, della Trasparenza e dell'A
 
 Per chiarezza espositiva la pagina sarà suddivisa in sottosezioni dedicate ad ognuno dei tre argomenti.
 
-=Anticorruzione=
+=Anticorruzione: la legge 190/2012=
+precisa la relazione illustrativa del disegno di legge relativo, l’obiettivo è la prevenzione e la repressione del fenomeno della corruzione attraverso un approccio multidisciplinare, nel quale gli strumenti sanzionatori si configurano solamente come alcuni dei fattori per la lotta alla corruzione e all’illegalità nell’azione amministrativa. In specifico si pongono a sostegno del provvedimento legislativo motivazioni di trasparenza e controllo proveniente dai cittadini e di adeguamento dell’ordinamento giuridico italiano agli standards internazionali. La relazione illustrativa precisa come la corruzione porti danni alla credibilità che si traducono in danni di ordine economico, dal momento che disincentiva gli investimenti anche stranieri, frenando di conseguenza lo sviluppo economico.
+<br>L’analisi sarà svolta mettendo in rilievo i soggetti, gli strumenti, gli obblighi, le deleghe e le modifiche normative e le misure repressive che la legge anticorruzione reca.
+
 ==Piano Nazionale Anticorruzione 2022==
 * [https://www.anticorruzione.it/documents/91439/2733112/PNA+2022+Delibera+n.7+del+17.01.2023.pdf/8406f509-5acc-d5eb-1bcb-a780980a988a?t=1674124681823 Piano Nazionale Anticorruzione 2022]
 *[https://www.anticorruzione.it/-/orientamenti-per-la-pianificazione-anticorruzione-e-trasparenza-2022 Orientamenti per la pianificazione anticorruzione 2022] (ANAC)
@@ -12,21 +15,21 @@ Per chiarezza espositiva la pagina sarà suddivisa in sottosezioni dedicate ad o
 * [https://leg16.camera.it/561?appro=728&Legge+190%2F2012+-+Misure+anticorruzione+nella+p.a. Scheda della Camera sulla Legge 190 2012]
 
 
-=PIAO: la sottosezione Rischi corruttivi e trasparenza=
+==PIAO: la sottosezione Rischi corruttivi e trasparenza==
 La sottosezione dedicata all'anticorruzione, che rimpiazza il precedente Piano per la prevenzione della corruzione, è compreso nella sezione Valore pubblico, performance e Anticorruzione.
 <br>Secondo le indicazioni dell'ANAC contenute nel PNA 2022, l’intento del legislatore è quello di evitare un’impostazione del PIAO quale mera giustapposizione di Piani assorbiti dal nuovo strumento e di arrivare ad una '''reingegnerizzazione dei processi delle attività delle PP.AA.''', in cui gli stessi siano costantemente valutati sotto i diversi profili della performance e dell’anticorruzione, assistiti da adeguate risorse sia
 finanziarie che umane. Ciò ha riflessi anche sul modo di lavorare dei vari soggetti che contribuiscono alla predisposizione
 del PIAO, necessariamente improntato ad una maggiore collaborazione
 
-==Struttura della sottosezione anticorruzione==
+===Struttura della sottosezione anticorruzione===
 Gli elementi strutturali della sezione anticorruzione del Piao vengono così individuati:
-===Obiettivi strategici===
+====Obiettivi strategici====
 Il primo obiettivo che va posto è quello del valore pubblico secondo le indicazioni che sono contenute nel D.M. n.
 132/2022.
 L’obiettivo della creazione di valore pubblico può essere raggiunto avendo chiaro che la prevenzione della corruzione e
 la trasparenza sono dimensioni del e per la creazione del valore pubblico, di natura trasversale per la realizzazione
 della missione istituzionale di ogni amministrazione o ente.
-===Analisi del contesto esterno ed interno. Mappatura dei processi===
+====Analisi del contesto esterno ed interno. Mappatura dei processi====
 L'analisi del contesto esterno ed interno
 diventa presupposto dell’intero processo di pianificazione per guidare sia nella scelta delle strategie capaci di produrre
 valore pubblico sia nella predisposizione delle diverse sottosezioni del PIAO
@@ -39,6 +42,10 @@ essere esaminata anche con riferimento alla sezione “Organizzazione e capitale
 È quindi importante che le amministrazioni svolgano una sola volta tali attività di analisi funzionali per le diverse sezioni
 di cui si compone il PIAO.
 
+=Il codice della trasparenza delle Pubbliche amministrazioni=
+In attuazione della legge anticorruzione, nel 2013 è stato adottato il Codice della trasparenza delle pubbliche amministrazioni, che ha riordinato le disposizioni in materia di obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni. Successivamente, nell'ambito della riforma della p.a., il Codice è stato modificato ed integrato al fine di ampliare gli ambiti di trasparenza della p.a. e di risolvere alcune criticità emerse nella prima fase di applicazione. In tale quadro, sono state introdotte alcune novità per l'ordinamento, come il diritto di accesso civico libero, alla stregua del Freedom of Information Act.
+*[https://temi.camera.it/leg17/temi/trasparenza_pa#:~:text=Lgs.,190%2F2012). Sintesi del codice della trasparenza] (Camera dei deputati) 
+
 ==Link esterni (DA SPOSTARE NELLA SEZIONE PIAO)==
 *[https://piao.dfp.gov.it/ Portale PIAO]
 *[https://www.anci.it/wp-content/uploads/PIAO_quaderno_operativo-Anci-n.-36.pdf Quaderno operativo] (ANCI) OTTIMO
@@ -50,9 +57,7 @@ di cui si compone il PIAO.
 *[https://www.regione.sardegna.it/regione/amministrazione-trasparente/altri-contenuti/piano-triennale-per-la-prevenzione-della-corruzione-e-per-la-trasparenza Regione Sardegna: il piano Anticorruzione nel PIAO]
 *[https://delibere.regione.sardegna.it/protected/54223/0/def/ref/DBR54224/ Nomina del responsabile della prevenzione della corruzione e della trasparenza dell’Amministrazione regionale. Legge 6 novembre 2012, n. 190, articolo 1, comma 7]
 
-=Il codice della trasparenza delle Pubbliche amministrazioni=
-In attuazione della legge anticorruzione, nel 2013 è stato adottato il Codice della trasparenza delle pubbliche amministrazioni, che ha riordinato le disposizioni in materia di obblighi di pubblicità, trasparenza e diffusione di informazioni da parte delle pubbliche amministrazioni. Successivamente, nell'ambito della riforma della p.a., il Codice è stato modificato ed integrato al fine di ampliare gli ambiti di trasparenza della p.a. e di risolvere alcune criticità emerse nella prima fase di applicazione. In tale quadro, sono state introdotte alcune novità per l'ordinamento, come il diritto di accesso civico libero, alla stregua del Freedom of Information Act.
-*[https://temi.camera.it/leg17/temi/trasparenza_pa#:~:text=Lgs.,190%2F2012). Sintesi del codice della trasparenza] (Camera dei deputati) 
+
 
 =Note=
 <references />
