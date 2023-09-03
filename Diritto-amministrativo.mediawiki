@@ -8,7 +8,7 @@ Pagina di accesso alle risorse relative al diritto amministrativo.
 *Profilo oggettivo: l'azione amministrativa
 *[[Le fonti]]
 *il profilo processuale
-==[[La relazione tra la PA ed i privati]]
+==[[La relazione tra la PA ed i privati]]==
 *Il potere amministrativo
 *L'interesse legittimo
 ==[[L'organizzazione]]==
