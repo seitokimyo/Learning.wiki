@@ -12,5 +12,8 @@ I principi costituzionali che ispirano l'azione amministrativa possono essere ri
 ====Principio di legalità====
 Oltre ad essere un principio generale dell'ordinamento italiano, il principio di legalità ha per la Pa un'accezione più specifica, in quanto ogni dimensione del potere amministrativo trova fondamento nella legge: così è per l'art. 97 della costituzione: ''"I pubblici uffici sono organizzati secondo disposizioni di legge in modo che siano assicurati il buon andamento e l'imparzialità dell'Amministrazione"'')
 ====Principio di buona amministrazione====
-L'enunciato dell'art. 97 Cost. relativo al principio di buona amministrazione viene poi declinato dall'art. 1 della legge 241/90 in economicità ed efficacia, pubblicità, trasparenza. Inoltre un tema sempre più importante è quello della celerità, tempestività del provvedimento amministrativo. 
-Con la legge 240/1991 il rispetto del buon andamento e dei criteri 
+L'enunciato dell'art. 97 Cost. relativo al principio di buona amministrazione viene poi declinato dall'art. 1 della legge 241/90 in '''economicità ed efficacia, pubblicità, trasparenza'''. Inoltre un tema sempre più importante è quello della celerità, tempestività del provvedimento amministrativo. 
+Con la legge 240/1991 il rispetto del buon andamento e dei criteri di tempestività assumono un carattere sostanziale e possono essere azionati anche in sede di Giudizio Amministrativo in quanto vera e propria violazione di legge.
+====Principio di pubblicità e trasparenza====
+Questo principio è volto a '''rendere visibile e controllabile dall'esterno''' l'operato della PA, secondo il canone della c.d. "Casa di vetro", sia ai fini di contrasto alla corruzione ma anche per conseguire una maggiore efficienza e consentire la partecipazione specifica (dei controinteressati) e generale (dei cittadini) all'attività della amministrazione pubblica.
+<br>
